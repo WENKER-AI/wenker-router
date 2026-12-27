@@ -6,16 +6,16 @@
 
 <p align="center">
   <strong>一个端口，统一所有 AI 工具。</strong><br/>
-  自托管的 OpenAI + Anthropic 双协议网关，内置 <b>181</b> 家模型供应商、登记 <b>269</b> 个模型条目，
+  自托管的 OpenAI + Anthropic 双协议网关，内置 <b>182</b> 家模型供应商、登记 <b>272</b> 个模型条目，
   网关实测对外可路由 <b>560+</b> 个模型 ID（含历史别名），开箱即用地对接 Claude Code、Cursor、Cline、OpenWebUI、Aider、Continue 等。
-  <br/><i>Lưu ý: 560+ là số model ID có thể route (kể alias lịch sử), 269 là số model khai báo tĩnh. Free tier (Pollinations/DuckDuckGo) có giới hạn quota và có thể trả 402/429. P2P module hiện tại cần cập nhật dependency để chạy.</i>
+  <br/><i>Lưu ý: 560+ là số model ID có thể route (kể alias lịch sử), 272 là số model khai báo tĩnh. Free tier (Pollinations/DuckDuckGo) có giới hạn quota và có thể trả 402/429. P2P module hiện tại cần cập nhật dependency để chạy.</i>
 </p>
 
 <p align="center">
   <img alt="version" src="https://img.shields.io/badge/version-2.0.0-4aa8ff?style=flat-square" />
   <img alt="node" src="https://img.shields.io/badge/node-%3E%3D18-7ee787?style=flat-square" />
   <img alt="license" src="https://img.shields.io/badge/license-MIT-4aa8ff?style=flat-square" />
-  <img alt="providers" src="https://img.shields.io/badge/providers-181-7ee787?style=flat-square" />
+  <img alt="providers" src="https://img.shields.io/badge/providers-182-7ee787?style=flat-square" />
   <img alt="models" src="https://img.shields.io/badge/models-560%2B-4aa8ff?style=flat-square" />
   <img alt="author" src="https://img.shields.io/badge/author-arist999-7ee787?style=flat-square" />
 </p>
@@ -46,7 +46,7 @@
   - [Anthropic 兼容](#anthropic-兼容端点)
   - [管理 API](#管理-api)
   - [鉴权与会话](#鉴权与会话)
-- [供应商大全（181 家 · 含 Logo）](#供应商大全181-家--含-logo)
+- [供应商大全（182 家 · 含 Logo）](#供应商大全182-家--含-logo)
 - [架构与设计](#架构与设计)
 - [环境变量与配置](#环境变量与配置)
 - [CLI 与脚本](#cli-与脚本)
@@ -151,7 +151,7 @@ npx wenker-router
 |---|---|
 | **Dashboard 仪表盘** | 实时统计：供应商数、在线数、免费源、总请求数、今日 token、额度进度 |
 | **Playground 试验场** | 内置聊天界面，支持 SSE 流式、Markdown 代码块、延迟(ms)、token 用量 |
-| **Providers 供应商** | 181 家全列表，逐个开关、填 key、测活(ping)、看模型清单 |
+| **Providers 供应商** | 182 家全列表，逐个开关、填 key、测活(ping)、看模型清单 |
 | **Routing 路由** | 编辑降级链：主源失败后依次尝试哪些备用源 |
 | **Keys 密钥** | 管理 WENKER 对外发放的 key（含 admin / playground 角色） |
 | **Logs 日志** | 每条请求的耗时、上游、`resolvedModel`、状态码、错误提示 |
@@ -217,11 +217,11 @@ npx wenker-router
 
 ---
 
-## 供应商大全（181 家 · 含 Logo）
+## 供应商大全（182 家 · 含 Logo）
 
 下表由 `server/config/providers-data.js` 自动汇总，按 **8 大分类**列出全部内置供应商：每行的图标是对应官网的 favicon（仅作指代与致谢，版权归各自所有者），并给出该供应商的**登记模型条目数**与**鉴权方式**（`免密 No-key` 表示匿名可用，但仍受上游额度限制）。
 
-> 口径说明：本表"模型数"合计为 **269**，是 `providers-data.js` 里**显式登记**的条目；而网关对外 `/v1/models` 实测可路由 **560+** 个 ID——因为除登记表外，WENKER 还会展开各家上游的默认模型集与大量历史别名（如 `gpt-4o`、`claude-3-5-sonnet` 等）。两者都对，只是统计口径不同：一个数"写死的条目"，一个数"实际能调的 ID"。
+> 口径说明：本表"模型数"合计为 **272**，是 `providers-data.js` 里**显式登记**的条目；而网关对外 `/v1/models` 实测可路由 **560+** 个 ID——因为除登记表外，WENKER 还会展开各家上游的默认模型集与大量历史别名（如 `gpt-4o`、`claude-3-5-sonnet` 等）。两者都对，只是统计口径不同：一个数"写死的条目"，一个数"实际能调的 ID"。
 
 
 ### WENKER 官方内置 — 3 家
@@ -259,7 +259,7 @@ npx wenker-router
 | <img src="https://icons.duckduckgo.com/ip3/api.openai.com.ico" alt="" height="20" width="20" /> | OpenAI Sora Video Preview | 1 | bearer | [api.openai.com](https://api.openai.com/v1/sora) |
 | <img src="https://icons.duckduckgo.com/ip3/x.ai.ico" alt="" height="20" width="20" /> | xAI (Grok) | 3 | bearer | [x.ai](https://x.ai/api) |
 
-### 云推理与网关 (Cloud Inference) — 47 家
+### 云推理与网关 (Cloud Inference) — 48 家
 
 |  | 名称 | 模型数 | 鉴权 | 官网 |
 |---|---|---:|---|---|
@@ -280,6 +280,7 @@ npx wenker-router
 | <img src="https://icons.duckduckgo.com/ip3/api.fluidstack.io.ico" alt="" height="20" width="20" /> | FluidStack AI Compute | 1 | bearer | [api.fluidstack.io](https://api.fluidstack.io/v1) |
 | <img src="https://icons.duckduckgo.com/ip3/fly-ai.fly.dev.ico" alt="" height="20" width="20" /> | Fly.io GPU Inference Node | 1 | bearer | [fly-ai.fly.dev](https://fly-ai.fly.dev/v1) |
 | <img src="https://icons.duckduckgo.com/ip3/friendli.ai.ico" alt="" height="20" width="20" /> | FriendliAI | 1 | bearer | [friendli.ai](https://friendli.ai) |
+| <img src="https://icons.duckduckgo.com/ip3/www.greenpt.com.ico" alt="" height="20" width="20" /> | GreenPT | 3 | bearer | [www.greenpt.com](https://www.greenpt.com/api) |
 | <img src="https://icons.duckduckgo.com/ip3/console.groq.com.ico" alt="" height="20" width="20" /> | Groq Cloud | 3 | bearer | [console.groq.com](https://console.groq.com) |
 | <img src="https://icons.duckduckgo.com/ip3/helicone.ai.ico" alt="" height="20" width="20" /> | Helicone AI Gateway | 1 | bearer | [helicone.ai](https://helicone.ai) |
 | <img src="https://icons.duckduckgo.com/ip3/{endpoint}.endpoints.huggingface.cloud.ico" alt="" height="20" width="20" /> | Hugging Face Dedicated Endpoints | 1 | bearer | [{endpoint}.endpoints.huggingface.cloud](https://{ENDPOINT}.endpoints.huggingface.cloud/v1) |
@@ -455,7 +456,7 @@ wenker-router/
 ├── server/
 │   ├── index.js             # Express 装配：CORS、body、护栏、路由、静态、404、错误中枢
 │   ├── config/
-│   │   └── providers-data.js# 181 家供应商的声明式配置（Base URL/鉴权/模型/分类）
+│   │   └── providers-data.js# 182 家供应商的声明式配置（Base URL/鉴权/模型/分类）
 │   ├── routes/
 │   │   ├── openai.js        # /v1/chat/completions · /v1/models · /v1/embeddings
 │   │   ├── anthropic.js     # /v1/messages

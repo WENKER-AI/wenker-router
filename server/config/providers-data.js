@@ -531,6 +531,30 @@ const PROVIDERS = [
 
   // ================= 3. FAST INFERENCE CLOUDS =================
   {
+    id: 'greenpt',
+    name: 'GreenPT',
+    category: 'inference',
+    baseUrl: 'https://api.greenpt.ai/v1',
+    authType: 'bearer',
+    headerName: 'Authorization',
+    isFree: false,
+    requiresAuth: true,
+    website: 'https://www.greenpt.com/api',
+    keyHelp: 'Tạo khóa tại account.greenpt.ai/api/keys. GLM-5.4 yêu cầu tín dụng API.',
+    description: 'API trò chuyện tương thích với OpenAI, xử lý yêu cầu tại EU.',
+    icon: 'Layers',
+    models: [
+      { id: 'glm-5.3-flash', name: 'GLM-5.3 Flash', contextWindow: 1000000, isFree: false },
+      {
+        id: 'deepseek-v4.1-flash-1214',
+        name: 'DeepSeek V4.1 Flash 1214',
+        contextWindow: 1000000,
+        isFree: false,
+      },
+      { id: 'glm-5.4', name: 'GLM-5.4', contextWindow: 1000000, isFree: false },
+    ],
+  },
+  {
     id: 'groq',
     name: 'Groq Cloud',
     category: 'inference',
