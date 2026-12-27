@@ -119,6 +119,11 @@ const DESCRIPTIONS = {
     zh: 'GitHub Models 允许开发者凭 GitHub PAT 令牌免费使用 GPT-4o、Claude、DeepSeek。',
     fr: 'GitHub Models permet aux développeurs d’utiliser gratuitement GPT-4o, Claude, DeepSeek via un token PAT GitHub.',
   },
+  greenpt: {
+    en: 'OpenAI-compatible chat API with inference in the EU.',
+    zh: '兼容 OpenAI 的聊天 API，在欧盟境内执行推理。',
+    fr: 'API de chat compatible avec OpenAI, avec inférence dans l’UE.',
+  },
   groq: {
     en: 'The fastest inference on the planet on LPU Tensor Streaming Processor chips.',
     zh: '基于 LPU 张量流处理器芯片的地球最快推理。',
@@ -576,6 +581,11 @@ const KEY_HELP = {
     en: 'Use a classic GitHub Personal Access Token (scope models:read): github.com -> Settings -> Developer settings -> Tokens (classic) -> Generate. Free, no card.',
     zh: '使用 classic 类型的 GitHub 个人访问令牌(scope models:read):github.com -> Settings -> Developer settings -> Tokens (classic)-> Generate。免费,无需信用卡。',
     fr: 'Utilisez un Personal Access Token GitHub de type classic (scope models:read) : github.com -> Settings -> Developer settings -> Tokens (classic) -> Generate. Gratuit, sans carte.',
+  },
+  greenpt: {
+    en: 'Create a key at account.greenpt.ai/api/keys. Use a Pro Max plan or API credits.',
+    zh: '在 account.greenpt.ai/api/keys 创建密钥，使用 Pro Max 套餐或 API 余额。',
+    fr: 'Créez une clé sur account.greenpt.ai/api/keys avec un forfait Pro Max ou des crédits API.',
   },
   groq: {
     en: 'Free key, no card: console.groq.com -> Login (Google/GitHub) -> API Keys -> Create API Key.',
