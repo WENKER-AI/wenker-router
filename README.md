@@ -6,9 +6,9 @@
 
 <p align="center">
   <strong>一个端口，统一所有 AI 工具。</strong><br/>
-  自托管的 OpenAI + Anthropic 双协议网关，内置 <b>182</b> 家模型供应商、登记 <b>271</b> 个模型条目，
+  自托管的 OpenAI + Anthropic 双协议网关，内置 <b>182</b> 家模型供应商、登记 <b>272</b> 个模型条目，
   网关实测对外可路由 <b>560+</b> 个模型 ID（含历史别名），开箱即用地对接 Claude Code、Cursor、Cline、OpenWebUI、Aider、Continue 等。
-  <br/><i>Lưu ý: 560+ là số model ID có thể route (kể alias lịch sử), 271 là số model khai báo tĩnh. Free tier (Pollinations/DuckDuckGo) có giới hạn quota và có thể trả 402/429. P2P module hiện tại cần cập nhật dependency để chạy.</i>
+  <br/><i>Lưu ý: 560+ là số model ID có thể route (kể alias lịch sử), 272 là số model khai báo tĩnh. Free tier (Pollinations/DuckDuckGo) có giới hạn quota và có thể trả 402/429. P2P module hiện tại cần cập nhật dependency để chạy.</i>
 </p>
 
 <p align="center">
@@ -221,7 +221,7 @@ npx wenker-router
 
 下表由 `server/config/providers-data.js` 自动汇总，按 **8 大分类**列出全部内置供应商：每行的图标是对应官网的 favicon（仅作指代与致谢，版权归各自所有者），并给出该供应商的**登记模型条目数**与**鉴权方式**（`免密 No-key` 表示匿名可用，但仍受上游额度限制）。
 
-> 口径说明：本表"模型数"合计为 **271**，是 `providers-data.js` 里**显式登记**的条目；而网关对外 `/v1/models` 实测可路由 **560+** 个 ID——因为除登记表外，WENKER 还会展开各家上游的默认模型集与大量历史别名（如 `gpt-4o`、`claude-3-5-sonnet` 等）。两者都对，只是统计口径不同：一个数"写死的条目"，一个数"实际能调的 ID"。
+> 口径说明：本表"模型数"合计为 **272**，是 `providers-data.js` 里**显式登记**的条目；而网关对外 `/v1/models` 实测可路由 **560+** 个 ID——因为除登记表外，WENKER 还会展开各家上游的默认模型集与大量历史别名（如 `gpt-4o`、`claude-3-5-sonnet` 等）。两者都对，只是统计口径不同：一个数"写死的条目"，一个数"实际能调的 ID"。
 
 
 ### WENKER 官方内置 — 3 家
@@ -280,7 +280,7 @@ npx wenker-router
 | <img src="https://icons.duckduckgo.com/ip3/api.fluidstack.io.ico" alt="" height="20" width="20" /> | FluidStack AI Compute | 1 | bearer | [api.fluidstack.io](https://api.fluidstack.io/v1) |
 | <img src="https://icons.duckduckgo.com/ip3/fly-ai.fly.dev.ico" alt="" height="20" width="20" /> | Fly.io GPU Inference Node | 1 | bearer | [fly-ai.fly.dev](https://fly-ai.fly.dev/v1) |
 | <img src="https://icons.duckduckgo.com/ip3/friendli.ai.ico" alt="" height="20" width="20" /> | FriendliAI | 1 | bearer | [friendli.ai](https://friendli.ai) |
-| <img src="https://icons.duckduckgo.com/ip3/www.greenpt.com.ico" alt="" height="20" width="20" /> | GreenPT | 2 | bearer | [www.greenpt.com](https://www.greenpt.com/api) |
+| <img src="https://icons.duckduckgo.com/ip3/www.greenpt.com.ico" alt="" height="20" width="20" /> | GreenPT | 3 | bearer | [www.greenpt.com](https://www.greenpt.com/api) |
 | <img src="https://icons.duckduckgo.com/ip3/console.groq.com.ico" alt="" height="20" width="20" /> | Groq Cloud | 3 | bearer | [console.groq.com](https://console.groq.com) |
 | <img src="https://icons.duckduckgo.com/ip3/helicone.ai.ico" alt="" height="20" width="20" /> | Helicone AI Gateway | 1 | bearer | [helicone.ai](https://helicone.ai) |
 | <img src="https://icons.duckduckgo.com/ip3/{endpoint}.endpoints.huggingface.cloud.ico" alt="" height="20" width="20" /> | Hugging Face Dedicated Endpoints | 1 | bearer | [{endpoint}.endpoints.huggingface.cloud](https://{ENDPOINT}.endpoints.huggingface.cloud/v1) |

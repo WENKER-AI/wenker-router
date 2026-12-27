@@ -583,9 +583,9 @@ const KEY_HELP = {
     fr: 'Utilisez un Personal Access Token GitHub de type classic (scope models:read) : github.com -> Settings -> Developer settings -> Tokens (classic) -> Generate. Gratuit, sans carte.',
   },
   greenpt: {
-    en: 'Create a key at account.greenpt.ai/api/keys. Use a Pro Max plan or API credits.',
-    zh: '在 account.greenpt.ai/api/keys 创建密钥，使用 Pro Max 套餐或 API 余额。',
-    fr: 'Créez une clé sur account.greenpt.ai/api/keys avec un forfait Pro Max ou des crédits API.',
+    en: 'Create a key at account.greenpt.ai/api/keys. GLM-5.4 requires API credits.',
+    zh: '在 account.greenpt.ai/api/keys 创建密钥，GLM-5.4 需要 API 余额。',
+    fr: 'Créez une clé sur account.greenpt.ai/api/keys. GLM-5.4 nécessite des crédits API.',
   },
   groq: {
     en: 'Free key, no card: console.groq.com -> Login (Google/GitHub) -> API Keys -> Create API Key.',

@@ -540,7 +540,7 @@ const PROVIDERS = [
     isFree: false,
     requiresAuth: true,
     website: 'https://www.greenpt.com/api',
-    keyHelp: 'Tạo khóa tại account.greenpt.ai/api/keys. Dùng gói Pro Max hoặc tín dụng API.',
+    keyHelp: 'Tạo khóa tại account.greenpt.ai/api/keys. GLM-5.4 yêu cầu tín dụng API.',
     description: 'API trò chuyện tương thích với OpenAI, xử lý yêu cầu tại EU.',
     icon: 'Layers',
     models: [
@@ -551,6 +551,7 @@ const PROVIDERS = [
         contextWindow: 1000000,
         isFree: false,
       },
+      { id: 'glm-5.4', name: 'GLM-5.4', contextWindow: 1000000, isFree: false },
     ],
   },
   {
